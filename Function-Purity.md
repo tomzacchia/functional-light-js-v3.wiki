@@ -1,5 +1,7 @@
 ### Pure Functions and Constants
 
+Pure functions should be able to run in complete isolation of the rest of the program. Below is an example of a function with no side-effects but is not pure.
+
 ```js
 1  var z =  1;
 2
