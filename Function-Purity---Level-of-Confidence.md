@@ -49,3 +49,20 @@ In this case `lines 1.5` and `lines 2.5` are the only lines we need to be concer
 
 	addComment(42, "first comment")
 ```
+
+```js 
+	function newComment(userID, commentID, comment) {
+		var record = {
+      id: commentID,
+      userID,
+      text: comment,
+    };
+
+		return buildCommentElement(record);
+	}
+
+	var commentID = uniqueID(); // first side effect extracted
+	var elem = newComment(42, commentID, "First Comment")
+
+	commentsList.appendChild(elem); // second side effect extracted
+```
