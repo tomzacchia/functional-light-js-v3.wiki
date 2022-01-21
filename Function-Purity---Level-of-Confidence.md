@@ -31,3 +31,21 @@ Pure functions should be able to run in complete isolation of the rest of the pr
 ```
 
 In this case `lines 1.5` and `lines 2.5` are the only lines we need to be concerned about if we are to worry about with respect the assignment of `z`. In the previous program there were possibly 11 lines where `z` could have been re-assigned.
+
+
+### Extracting Impurities
+
+```js
+	function addComment(userID, comment) {
+		var record = {
+			id: uniqueID(), // first side effect
+			userID,
+			text: comment,
+		};
+
+		var elem = buildCommentElement(record);
+		commentsList.appendChild(elemnt); // second side effect
+	}
+
+	addComment(42, "first comment")
+```
