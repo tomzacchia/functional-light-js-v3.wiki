@@ -1,3 +1,5 @@
+### Pure Functions and Constants
+
 ```js
 1  var z =  1;
 2
