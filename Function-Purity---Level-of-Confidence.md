@@ -66,3 +66,5 @@ In this case `lines 1.5` and `lines 2.5` are the only lines we need to be concer
 
 	commentsList.appendChild(elem); // second side effect extracted
 ```
+
+We don't get rid of side effects entirely however we extract out impurities.
